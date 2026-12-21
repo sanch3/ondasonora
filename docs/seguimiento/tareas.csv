@@ -1,17 +1,18 @@
 ID,Tarea,Relación con UD1,Depende de,Recursos,Prioridad,Estimación (h),Previsión,Estado
 T01,Análisis del servicio de reservas (P01),A.1–B.6,—,Plantilla P01,Alta,10,Oct 2026,Hecho
-T02,Organizar repositorio tablero y registros (P02),B.6 fase 1,T01,GitHub Projects/Issues,Alta,8,Nov–Dic 2026,En revisión
-T03,Bocetos de pantallas de la app cliente,B.4 operaciones de cliente,T01,Herramienta de bocetos,Alta,6,Ene 2027 sem 1,Por hacer
-T04,Bocetos de la zona de gestión,B.1 recepción y técnico; B.4,T01,Herramienta de bocetos,Media,4,Ene 2027 sem 1,Por hacer
-T05,Modelo de datos,B.2,T01,Herramienta de diagramas,Alta,8,Ene 2027 sem 2,Por hacer
-T06,Proyecto backend y BD con datos de prueba,B.2; A.3,T05,IDE; SGBD; Git,Alta,6,Ene 2027 sem 3,Por hacer
-T07,Registro inicio de sesión y roles,B.1; B.4 filas 1–2,T06,Backend,Alta,10,Ene 2027 sem 4,Por hacer
-T08,Disponibilidad por modelo (horas sesiones bloques),B.3 tabla de modelos,T06,Backend,Alta,12,Feb 2027 sem 1–2,Por hacer
-T09,Crear reserva con control de solapes y límites,B.3 crear; B.5 casos 1 4 5 7,T07 T08,Backend,Alta,10,Feb 2027 sem 3,Por hacer
+T02,"Organizar repositorio, tablero y registros (P02)",B.6 fase 1,T01,GitHub Projects/Issues,Alta,8,Nov–Dic 2026,Hecho
+T17,Memoria inicial (P03),Todo el análisis; P02,"T01, T02",Plantilla P03; guía de la memoria,Alta,10,Dic 2026,En revisión
+T03,"Bocetos del cliente Android: disponibilidad, reservar, mis reservas",B.4 operaciones de cliente,T01,Herramienta de bocetos,Alta,6,Ene 2027 sem 1,Por hacer
+T04,"Bocetos del cliente gráfico: agenda, conciertos, bloqueos",B.1 recepción y técnico; B.4,T01,Herramienta de bocetos,Media,4,Ene 2027 sem 1,Por hacer
+T05,"Modelo de datos: usuarios, clientes, espacios, reservas, bloqueos",B.2,T17,Herramienta de diagramas,Alta,8,Ene 2027 sem 2,Por hacer
+T06,Proyecto backend y BD con datos de prueba,B.2; A.3,"T05, H3",IDE; SGBD; Git,Alta,6,Ene 2027 sem 3,Por hacer
+T07,"Registro, inicio de sesión y roles",B.1; B.4 filas 1–2,T06,Backend,Alta,10,Ene 2027 sem 4,Por hacer
+T08,"Disponibilidad por modelo: horas, sesiones y bloques",B.3 tabla de modelos,T06,Backend,Alta,12,Feb 2027 sem 1–2,Por hacer
+T09,Crear reserva con control de solapes y límites,B.3 crear; B.5 casos 1 4 5 7,"T07, T08",Backend,Alta,10,Feb 2027 sem 3,Por hacer
 T10,Modificar y cancelar con plazos,B.3 modificar/cancelar; B.5 caso 6,T09,Backend,Alta,8,Feb 2027 sem 4,Por hacer
-T11,Conciertos: pendiente aprobar rechazar,B.3 estados; B.5 caso 3,T09,Backend,Media,8,Mar 2027 sem 1,Por hacer
-T12,Bloqueos técnicos y finalización automática,B.4 últimas filas; B.5 caso 2,T09,Backend,Media,8,Mar 2027 sem 2,Por hacer
-T13,App cliente,B.4 operaciones de cliente,T03 T07 T08,IDE; emulador,Alta,20,Mar 2027 sem 2–4,Por hacer
-T14,Zona de gestión,B.4 operaciones de recepción,T04 T11 T12,IDE; navegador,Media,14,Abr 2027 sem 1–2,Por hacer
-T15,Integración y pruebas de B.5,B.5 casos 1–8,T13 T14,Plan de pruebas,Alta,12,Abr 2027 sem 3–4,Por hacer
-T16,Memoria y defensa,Todo el análisis,T15,Plantillas del curso,Alta,12,May 2027,Por hacer
+T11,"Conciertos: pendiente, aprobar y rechazar",B.3 estados; B.5 caso 3,T09,Backend,Media,8,Mar 2027 sem 1,Por hacer
+T12,"Bloqueos, técnicos, avisos (CR-001) y finalización automática",B.4 últimas filas; B.5 caso 2,T09,Backend,Media,10,Mar 2027 sem 2,Por hacer
+T13,Cliente Android conectado al backend,B.4 operaciones de cliente,"T03, T07, T08",IDE; emulador,Alta,20,Mar 2027 sem 2–4,Por hacer
+T14,Cliente gráfico conectado al backend,B.4 operaciones de recepción,"T04, T11, T12",IDE; navegador,Media,14,Abr 2027 sem 1–2,Por hacer
+T15,Integración y pruebas de los casos E1–E9,B.5 casos 1–8,"T13, T14",Plan de pruebas,Alta,12,Abr 2027 sem 3–4,Por hacer
+T16,Memoria final y defensa,Todo el análisis,T15,Plantillas del curso,Alta,12,May 2027,Por hacer
